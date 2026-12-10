@@ -1,0 +1,13 @@
+{
+  "name": "skating-finish-review-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "serve": "node serve.mjs ../dist 8901 traffic.jsonl",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.49.1"
+  }
+}

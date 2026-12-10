@@ -1,0 +1,192 @@
+{
+  "front": {
+    "leader": 5,
+    "count": 96,
+    "whole": {
+      "source": "front-whole--5-96.webm",
+      "start": -5,
+      "length": 101,
+      "bytes": 515968
+    },
+    "block": [
+      {
+        "source": "front-block-0-24.webm",
+        "start": 0,
+        "length": 24,
+        "bytes": 117539
+      },
+      {
+        "source": "front-block-24-48.webm",
+        "start": 24,
+        "length": 24,
+        "bytes": 118381
+      },
+      {
+        "source": "front-block-48-72.webm",
+        "start": 48,
+        "length": 24,
+        "bytes": 117715
+      },
+      {
+        "source": "front-block-72-96.webm",
+        "start": 72,
+        "length": 24,
+        "bytes": 118540
+      }
+    ],
+    "short": [
+      {
+        "source": "front-short-0-8.webm",
+        "start": 0,
+        "length": 8,
+        "bytes": 52172
+      },
+      {
+        "source": "front-short-8-16.webm",
+        "start": 8,
+        "length": 8,
+        "bytes": 52350
+      },
+      {
+        "source": "front-short-16-24.webm",
+        "start": 16,
+        "length": 8,
+        "bytes": 52439
+      },
+      {
+        "source": "front-short-24-32.webm",
+        "start": 24,
+        "length": 8,
+        "bytes": 52631
+      },
+      {
+        "source": "front-short-32-40.webm",
+        "start": 32,
+        "length": 8,
+        "bytes": 52755
+      },
+      {
+        "source": "front-short-40-48.webm",
+        "start": 40,
+        "length": 8,
+        "bytes": 52584
+      },
+      {
+        "source": "front-short-48-56.webm",
+        "start": 48,
+        "length": 8,
+        "bytes": 52506
+      },
+      {
+        "source": "front-short-56-64.webm",
+        "start": 56,
+        "length": 8,
+        "bytes": 52299
+      },
+      {
+        "source": "front-short-64-72.webm",
+        "start": 64,
+        "length": 8,
+        "bytes": 52437
+      },
+      {
+        "source": "front-short-72-80.webm",
+        "start": 72,
+        "length": 8,
+        "bytes": 52149
+      },
+      {
+        "source": "front-short-80-88.webm",
+        "start": 80,
+        "length": 8,
+        "bytes": 52961
+      },
+      {
+        "source": "front-short-88-96.webm",
+        "start": 88,
+        "length": 8,
+        "bytes": 52910
+      }
+    ]
+  },
+  "side": {
+    "leader": 11,
+    "count": 64,
+    "whole": {
+      "source": "side-whole--11-64.webm",
+      "start": -11,
+      "length": 75,
+      "bytes": 385446
+    },
+    "block": [
+      {
+        "source": "side-block-0-24.webm",
+        "start": 0,
+        "length": 24,
+        "bytes": 118412
+      },
+      {
+        "source": "side-block-24-48.webm",
+        "start": 24,
+        "length": 24,
+        "bytes": 118460
+      },
+      {
+        "source": "side-block-48-64.webm",
+        "start": 48,
+        "length": 16,
+        "bytes": 104422
+      }
+    ],
+    "short": [
+      {
+        "source": "side-short-0-8.webm",
+        "start": 0,
+        "length": 8,
+        "bytes": 52321
+      },
+      {
+        "source": "side-short-8-16.webm",
+        "start": 8,
+        "length": 8,
+        "bytes": 52400
+      },
+      {
+        "source": "side-short-16-24.webm",
+        "start": 16,
+        "length": 8,
+        "bytes": 52603
+      },
+      {
+        "source": "side-short-24-32.webm",
+        "start": 24,
+        "length": 8,
+        "bytes": 52424
+      },
+      {
+        "source": "side-short-32-40.webm",
+        "start": 32,
+        "length": 8,
+        "bytes": 52877
+      },
+      {
+        "source": "side-short-40-48.webm",
+        "start": 40,
+        "length": 8,
+        "bytes": 52653
+      },
+      {
+        "source": "side-short-48-56.webm",
+        "start": 48,
+        "length": 8,
+        "bytes": 52962
+      },
+      {
+        "source": "side-short-56-64.webm",
+        "start": 56,
+        "length": 8,
+        "bytes": 52476
+      }
+    ]
+  }
+}

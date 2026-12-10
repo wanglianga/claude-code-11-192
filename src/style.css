@@ -1,0 +1,69 @@
+body {
+  font: 16px system-ui, sans-serif;
+  margin: 1rem;
+  color: #17253b;
+  background: #f6f8fa;
+}
+button {
+  margin: 0.2rem;
+  padding: 0.35rem 0.65rem;
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+button.current {
+  outline: 2px solid #1f5fbf;
+  font-weight: 700;
+}
+button kbd {
+  margin-left: 0.35rem;
+  font-size: 0.75em;
+  color: #667;
+}
+.panels {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin: 0.5rem 0;
+}
+figure {
+  margin: 0;
+}
+canvas,
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background: #22354b;
+}
+output {
+  display: block;
+  margin: 0.55rem 0;
+  font-weight: 600;
+}
+figcaption {
+  min-height: 1.4em;
+  padding-top: 0.2rem;
+}
+.hint {
+  margin-left: 0.5rem;
+  color: #8a4b00;
+}
+#receipt {
+  border: 2px solid #1f5fbf;
+  border-radius: 6px;
+  padding: 0.8rem;
+  margin-top: 1rem;
+  background: #fff;
+}
+#receipt h2 small {
+  font-size: 0.6em;
+  font-weight: 400;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}

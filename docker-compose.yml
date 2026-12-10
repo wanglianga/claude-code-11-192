@@ -1,0 +1,5 @@
+services:
+  review:
+    build: .
+    ports:
+      - "8080:80"
